@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Discovering Moscow — Soviet Era Quest</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+<style>
+  /* Language Switching */
+  body.lang-en .lang-ru { display: none !important; }
+  body.lang-ru .lang-en { display: none !important; }
+  
+  /* Additional layout fixes */
+  .slide-bg {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+  }
+  .overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+  }
+  .content {
+    position: relative;
+    z-index: 3;
+    width: 92%;
+    max-width: 1280px;
+    padding: 28px;
+  }
+</style>
+</head>
+<body class="lang-en">
+
+<!-- TOP PROGRESS BAR -->
+<div id="progressBar" class="progress-bar" style="width: 10%;"></div>
+
+<!-- ═══════════════════════════════════════════
+     SLIDE 1 — TITLE
+     ═══════════════════════════════════════════ -->
+<section class="slide active" id="s1">
+  <div class="slide-bg">
+    <img src="pictures/title.jpg" alt="Moscow Kremlin at night" class="bg-img ken-burns">
+    <div class="overlay red-gradient"></div>
+  </div>
+  <div class="content center-col">
+    <span class="chip anim a-down">
+      <i class="fas fa-map-marked-alt"></i>&nbsp; 
+      <span class="lang-en">Walking Historical Quest</span>
+      <span class="lang-ru">Пешеходный исторический квест</span>
+      &nbsp;<i class="fas fa-map-marked-alt"></i>
+    </span>
+    <h1 class="title-hero anim a-up d1">
+      <span class="accent lang-en">Discovering</span><span class="accent lang-ru">Открывая</span><br>
+      <span class="lang-en">Moscow</span><span class="lang-ru">Москву</span>
+    </h1>
+    <h2 class="title-sub anim a-up d2">
+      <span class="lang-en">Soviet Moscow: Echoes of the Red Era (1917–1991)</span>
+      <span class="lang-ru">Советская Москва: Эхо Красной Эпохи (1917–1991)</span>
+    </h2>
+    <div class="line-gold anim a-scale d3"></div>
+    <ul class="title-meta anim a-up d4">
+      <li>
+        <i class="fas fa-map-pin"></i> 
+        <span class="lang-en">Central Moscow — Red Square → VDNKh</span>
+        <span class="lang-ru">Центр Москвы — Красная площадь → ВДНХ</span>
+      </li>
+      <li>
+        <i class="fas fa-clock"></i> 
+        <span class="lang-en">Duration: 2.5–3 hours on foot</span>
+        <span class="lang-ru">Время: 2.5–3 часа пешком</span>
+      </li>
+      <li>
+        <i class="fas fa-route"></i> 
+        <span class="lang-en">Distance: approx. 6 km + 1 metro ride</span>
+        <span class="lang-ru">Дистанция: около 6 км + 1 поездка в метро</span>
+      </li>
+      <li>
+        <i class="fas fa-flag-checkered"></i> 
+        <span class="lang-en">6 Historical Locations</span>
+        <span class="lang-ru">6 исторических точек</span>
+      </li>
+    </ul>
+    <div class="title-footer anim a-up d5">
+      <p>
+        <i class="fas fa-users"></i> 
+        <span class="lang-en">Prepared by: <strong>Gulnur & Team</strong></span>
+        <span class="lang-ru">Подготовили: <strong>Гюльнур и команда</strong></span>
+      </p>
+      <p>
+        <i class="fas fa-university"></i> 
+        <span class="lang-en">Course: History of Russia for International Students</span>
+        <span class="lang-ru">Курс: История России для иностранных студентов</span>
+      </p>
+      <p>
+        <i class="fas fa-calendar-alt"></i> 
+        <span class="lang-en">Academic Year 2025–2026</span>
+        <span class="lang-ru">Учебный год 2025–2026</span>
+      </p>
+    </div>
+  </div>
+  <div class="particles"></div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     SLIDE 2 — OVERVIEW
+     ═══════════════════════════════════════════ -->
+<section class="slide" id="s2">
+  <div class="slide-bg">
+    <img src="pictures/overview.jpg" alt="Moscow skyline" class="bg-img">
+    <div class="overlay dark-overlay"></div>
+  </div>
+  <div class="content grid-2col">
+    <div class="left-col">
+      <span class="chip anim a-right"><i class="fas fa-compass"></i> 
+        <span class="lang-en">Overview</span>
+        <span class="lang-ru">Обзор</span>
+      </span>
+      <h2 class="sec-title anim a-right d1">
+        <span class="lang-en">Quest Overview</span>
+        <span class="lang-ru">Обзор квеста</span>
+      </h2>
+      <p class="text anim a-right d2">
+        <span class="lang-en">Walk through Moscow's most significant Soviet-era landmarks. Discover how communist ideology was expressed through monumental architecture, and understand why these places still shape Russia's identity today.</span>
+        <span class="lang-ru">Пройдите по самым значимым советским достопримечательностям Москвы. Узнайте, как коммунистическая идеология выражалась в монументальной архитектуре, и поймите, почему эти места до сих пор формируют облик России.</span>
+      </p>
+      <p class="text anim a-right d3">
+        <strong>
+          <span class="lang-en">Storyline:</span>
+          <span class="lang-ru">Сюжетная линия:</span>
+        </strong> 
+        <em>
+          <span class="lang-en">"From Revolution to Collapse — how the Soviet state built a new world in stone, steel and marble."</span>
+          <span class="lang-ru">«От революции до распада — как советское государство строило новый мир из камня, стали и мрамора».</span>
+        </em>
+      </p>
+      <div class="tags anim a-right d4">
+        <div class="tag">
+          <span>
+            <span class="lang-en">Theme:</span>
+            <span class="lang-ru">Тема:</span>
+          </span>
+          <span class="lang-en">Soviet Era 1917–1991</span>
+          <span class="lang-ru">Советская эпоха 1917–1991</span>
+        </div>
+        <div class="tag">
+          <span>
+            <span class="lang-en">Area:</span>
+            <span class="lang-ru">Район:</span>
+          </span>
+          <span class="lang-en">Tverskaya → Red Square → VDNKh</span>
+          <span class="lang-ru">Тверская → Красная площадь → ВДНХ</span>
+        </div>
+        <div class="tag">
+          <span>
+            <span class="lang-en">Format:</span>
+            <span class="lang-ru">Формат:</span>
+          </span>
+          <span class="lang-en">Walking Quest + Presentation</span>
+          <span class="lang-ru">Пешеходный квест + Презентация</span>
+        </div>
+      </div>
+    </div>
+    <div class="right-col">
+      <div class="card anim a-left d2">
+        <h3 class="card-title"><i class="fas fa-list-ol"></i> 
+          <span class="lang-en">Route Stops</span>
+          <span class="lang-ru">Точки маршрута</span>
+        </h3>
+        <ol class="route-ol">
+          <li class="anim a-left d3">
+            <span class="stop-num">01</span>
+            <div>
+              <strong>
+                <span class="lang-en">Red Square & Lenin's Mausoleum</span>
+                <span class="lang-ru">Красная площадь и Мавзолей Ленина</span>
+              </strong>
+              <br><small><span class="lang-en">Heart of Soviet power</span><span class="lang-ru">Сердце советской власти</span></small>
+            </div>
+          </li>
+          <li class="anim a-left d4">
+            <span class="stop-num">02</span>
+            <div>
+              <strong>
+                <span class="lang-en">GUM Department Store</span>
+                <span class="lang-ru">ГУМ Универмаг</span>
+              </strong>
+              <br><small><span class="lang-en">Palace of Soviet shopping</span><span class="lang-ru">Дворец советской торговли</span></small>
+            </div>
+          </li>
+          <li class="anim a-left d4">
+            <span class="stop-num">03</span>
+            <div>
+              <strong>
+                <span class="lang-en">Bolshoi Theatre</span>
+                <span class="lang-ru">Большой театр</span>
+              </strong>
+              <br><small><span class="lang-en">Where the USSR was born</span><span class="lang-ru">Где родился СССР</span></small>
+            </div>
+          </li>
+          <li class="anim a-left d5">
+            <span class="stop-num">04</span>
+            <div>
+              <strong>
+                <span class="lang-en">Metro: Komsomolskaya Station</span>
+                <span class="lang-ru">Метро: станция Комсомольская</span>
+              </strong>
+              <br><small><span class="lang-en">Underground palace of the people</span><span class="lang-ru">Подземный дворец для народа</span></small>
+            </div>
+          </li>
+          <li class="anim a-left d5">
+            <span class="stop-num">05</span>
+            <div>
+              <strong>
+                <span class="lang-en">VDNKh Exhibition Center</span>
+                <span class="lang-ru">Выставка ВДНХ</span>
+              </strong>
+              <br><small><span class="lang-en">Propaganda in architecture</span><span class="lang-ru">Пропаганда в архитектуре</span></small>
+            </div>
+          </li>
+          <li class="anim a-left d6">
+            <span class="stop-num">06</span>
+            <div>
+              <strong>
+                <span class="lang-en">Worker & Kolkhoz Woman</span>
+                <span class="lang-ru">Рабочий и колхозница</span>
+              </strong>
+              <br><small><span class="lang-en">Iconic symbol of Soviet ideology</span><span class="lang-ru">Иконический символ советской идеологии</span></small>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     SLIDE 3 — STOP 1: RED SQUARE
+     ═══════════════════════════════════════════ -->
+<section class="slide" id="s3">
+  <div class="slide-bg">
+    <img src="pictures/red_square.jpg" alt="Red Square and Lenin's Mausoleum" class="bg-img">
+    <div class="overlay dark-overlay"></div>
+  </div>
+  <div class="content loc-layout">
+    <div class="loc-head">
+      <div class="loc-number anim a-down">01</div>
+      <h2 class="loc-name anim a-up d1">
+        <span class="lang-en">Red Square & Lenin's Mausoleum</span>
+        <span class="lang-ru">Красная площадь и Мавзолей Ленина</span>
+      </h2>
+      <div class="loc-badges anim a-up d2">
+        <span class="loc-badge"><i class="far fa-calendar"></i> 
+          <span class="lang-en">15th Century / 1924</span>
+          <span class="lang-ru">XV век / 1924 год</span>
+        </span>
+        <span class="loc-badge"><i class="fas fa-map-pin"></i> 
+          <span class="lang-en">Red Square, Moscow</span>
+          <span class="lang-ru">Красная площадь, Москва</span>
+        </span>
+        <span class="loc-badge"><i class="fas fa-ruler-combined"></i> 
+          <span class="lang-en">Area: 23,000 m²</span>
+          <span class="lang-ru">Площадь: 23 000 м²</span>
+        </span>
+      </div>
+    </div>
+    
+    <div class="loc-grid">
+      <!-- Block 1: History -->
+      <div class="block b-history anim a-up d3">
+        <div class="b-head">
+          <i class="fas fa-scroll"></i>
+          <h3>
+            <span class="lang-en">Historical Context</span>
+            <span class="lang-ru">Исторический контекст</span>
+          </h3>
+        </div>
+        <p>
+          <span class="lang-en">Red Square has been the historical and political heart of Russia since the late 15th century when Ivan III cleared the area for trade. In 1924, following the death of Vladimir Lenin, a wooden mausoleum was built to house his embalmed body, which was later replaced by the current granite structure designed by Alexey Shchusev in 1930. During the Soviet era, the square was the main stage for massive military parades demonstrating state power. It symbolises both the transition of power and the centralisation of Soviet ideological worship.</span>
+          <span class="lang-ru">Красная площадь является историческим и политическим сердцем России с конца XV века, когда Иван III освободил эту территорию для торговли. В 1924 году, после смерти Владимира Ленина, был построен деревянный мавзолей для его забальзамированного тела, который позже в 1930 году заменили на нынешнее гранитное сооружение по проекту Алексея Щусева. В советскую эпоху площадь была главной ареной для масштабных военных парадов, демонстрирующих мощь государства. Она символизирует как переход власти, так и централизацию советского идеологического культа.</span>
+        </p>
+      </div>
+      
+      <!-- Block 2: Interactive Task -->
+      <div class="block b-task anim a-up d4">
+        <div class="b-head">
+          <i class="fas fa-clipboard-check"></i>
+          <h3>
+            <span class="lang-en">Interactive Task</span>
+            <span class="lang-ru">Интерактивное задание</span>
+          </h3>
+        </div>
+        <p>
+          <strong>
+            <span class="lang-en">📸 Photo & Observation Task:</span>
+            <span class="lang-ru">📸 Фото и наблюдение:</span>
+          </strong><br>
+          <span class="lang-en">Walk to Lenin's Mausoleum. Take a photo of the granite steps and note the architectural geometry. Find the inscription "ЛЕНИН" above the entrance. Why do you think the architect Shchusev chose red granite and black labradorite for the facade? What emotions do these colors evoke?</span>
+          <span class="lang-ru">Подойдите к Мавзолею Ленина. Сделайте фотографию гранитных ступеней и обратите внимание на архитектурную геометрию. Найдите надпись «ЛЕНИН» над входом. Как вы думаете, почему архитектор Щусев выбрал красный гранит и черный лабрадорит для фасада? Какие эмоции вызывают эти цвета?</span>
+        </p>
+      </div>
+      
+      <!-- Block 3: Reflection -->
+      <div class="block b-think anim a-up d5">
+        <div class="b-head">
+          <i class="fas fa-lightbulb"></i>
+          <h3>
+            <span class="lang-en">Reflection Question</span>
+            <span class="lang-ru">Вопрос для размышления</span>
+          </h3>
+        </div>
+        <p>
+          <em>
+            <span class="lang-en">"Lenin's Mausoleum stands directly next to the Kremlin walls, representing the core of Soviet power. How does placing a modern tomb in a medieval square shape national memory? Can a place of state mourning also be a tourist attraction?"</span>
+            <span class="lang-ru">«Мавзолей Ленина стоит у стен средневекового Кремля, представляя ядро советской власти. Как размещение современной усыпальницы на средневековой площади влияет на национальную память? Может ли место государственной скорби быть также туристической достопримечательностью?»</span>
+          </em>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     SLIDE 4 — STOP 2: GUM
+     ═══════════════════════════════════════════ -->
+<section class="slide" id="s4">
+  <div class="slide-bg">
+    <img src="pictures/gum.jpg" alt="GUM Department Store" class="bg-img">
+    <div class="overlay dark-overlay"></div>
+  </div>
+  <div class="content loc-layout">
+    <div class="loc-head">
+      <div class="loc-number anim a-down">02</div>
+      <h2 class="loc-name anim a-up d1">
+        <span class="lang-en">GUM Department Store</span>
+        <span class="lang-ru">ГУМ Универмаг</span>
+      </h2>
+      <div class="loc-badges anim a-up d2">
+        <span class="loc-badge"><i class="far fa-calendar"></i> 
+          <span class="lang-en">Opened 1893 / 1921</span>
+          <span class="lang-ru">Открыт в 1893 / 1921 г.</span>
+        </span>
+        <span class="loc-badge"><i class="fas fa-map-pin"></i> 
+          <span class="lang-en">Red Square, 3, Moscow</span>
+          <span class="lang-ru">Красная площадь, 3, Москва</span>
+        </span>
+        <span class="loc-badge"><i class="fas fa-ruler-combined"></i> 
+          <span class="lang-en">Area: 2.5 Hectares</span>
+          <span class="lang-ru">Площадь: 2.5 гектара</span>
+        </span>
+      </div>
+    </div>
+    
+    <div class="loc-grid">
+      <!-- Block 1: History -->
+      <div class="block b-history anim a-up d3">
+        <div class="b-head">
+          <i class="fas fa-scroll"></i>
+          <h3>
+            <span class="lang-en">Historical Context</span>
+            <span class="lang-ru">Исторический контекст</span>
+          </h3>
+        </div>
+        <p>
+          <span class="lang-en">Originally built in 1893 by Alexander Pomerantsev as the Upper Trading Rows, this building is a masterpiece of Russian Revival architecture with a spectacular glass roof designed by Vladimir Shukhov. In 1921, Lenin re-opened it as the State Department Store (GUM) to support his New Economic Policy (NEP), converting it into a model Soviet retail space. In 1953, under Khrushchev, it was remodeled to showcase the superiority of Soviet consumer goods. Today, it remains one of Moscow's premier shopping destinations. It represents the complex relationship between socialist ideology and consumer culture.</span>
+          <span class="lang-ru">Построенный в 1893 году Александром Померанцевым как Верхние торговые ряды, ГУМ является шедевром псевдорусской архитектуры с великолепной стеклянной крышей инженера Владимира Шухова. В 1921 году Ленин вновь открыл его как Государственный универсальный магазин (ГУМ) в рамках Новой экономической политики (НЭП), превратив в образцовое советское торговое пространство. В 1953 году, при Хрущеве, здание реконструировали для демонстрации превосходства советских потребительских товаров. Сегодня он остается главным торговым центром Москвы, отражая сложные отношения между социалистической идеологией и культурой потребления.</span>
+        </p>
+      </div>
+      
+      <!-- Block 2: Interactive Task -->
+      <div class="block b-task anim a-up d4">
+        <div class="b-head">
+          <i class="fas fa-clipboard-check"></i>
+          <h3>
+            <span class="lang-en">Interactive Task</span>
+            <span class="lang-ru">Интерактивное задание</span>
+          </h3>
+        </div>
+        <p>
+          <strong>
+            <span class="lang-en">👁️ Observation & Photo Task:</span>
+            <span class="lang-ru">👁️ Наблюдение и фото:</span>
+          </strong><br>
+          <span class="lang-en">Walk inside GUM and look up at the giant glass arches. Find the historic Soviet fountain in the center. Take a photo next to the fountain, which has been a meeting place for Muscovites for over a century. Note how the historical trading layout has been preserved.</span>
+          <span class="lang-ru">Зайдите внутрь ГУМа и посмотрите вверх на гигантские стеклянные арки. Найдите исторический советский фонтан в центре. Сделайте фото у фонтана, который служит местом встреч москвичей уже более века. Обратите внимание, как сохранилась историческая планировка торговых рядов.</span>
+        </p>
+      </div>
+      
+      <!-- Block 3: Reflection -->
+      <div class="block b-think anim a-up d5">
+        <div class="b-head">
+          <i class="fas fa-lightbulb"></i>
+          <h3>
+            <span class="lang-en">Reflection Question</span>
+            <span class="lang-ru">Вопрос для размышления</span>
+          </h3>
+        </div>
+        <p>
+          <em>
+            <span class="lang-en">"GUM was built under Tsarist capitalism, nationalized by the Soviets, and is now a hub for luxury Western brands. How does the shifting purpose of this building reflect Russia's economic transitions over the last 130 years?"</span>
+            <span class="lang-ru">«ГУМ был построен при царском капитализме, национализирован советами, а теперь наполнен роскошными западными брендами. Как смена назначения этого здания отражает экономические переходы России за последние 130 лет?»</span>
+          </em>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     SLIDE 5 — STOP 3: BOLSHOI THEATRE
+     ═══════════════════════════════════════════ -->
+<section class="slide" id="s5">
+  <div class="slide-bg">
+    <img src="pictures/bolshoi.jpg" alt="Bolshoi Theatre at night" class="bg-img">
+    <div class="overlay dark-overlay"></div>
+  </div>
+  <div class="content loc-layout">
+    <div class="loc-head">
+      <div class="loc-number anim a-down">03</div>
+      <h2 class="loc-name anim a-up d1">
+        <span class="lang-en">Bolshoi Theatre</span>
+        <span class="lang-ru">Большой театр</span>
+      </h2>
+      <div class="loc-badges anim a-up d2">
+        <span class="loc-badge"><i class="far fa-calendar"></i> 
+          <span class="lang-en">Opened 1825 / 1922</span>
+          <span class="lang-ru">Открыт в 1825 / 1922 г.</span>
+        </span>
+        <span class="loc-badge"><i class="fas fa-map-pin"></i> 
+          <span class="lang-en">Teatralnaya Sq. 1, Moscow</span>
+          <span class="lang-ru">Театральная площадь, 1, Москва</span>
+        </span>
+        <span class="loc-badge"><i class="fas fa-ruler-combined"></i> 
+          <span class="lang-en">Style: Classicist Portico</span>
+          <span class="lang-ru">Стиль: Классический портик</span>
+        </span>
+      </div>
+    </div>
+    
+    <div class="loc-grid">
+      <!-- Block 1: History -->
+      <div class="block b-history anim a-up d3">
+        <div class="b-head">
+          <i class="fas fa-scroll"></i>
+          <h3>
+            <span class="lang-en">Historical Context</span>
+            <span class="lang-ru">Исторический контекст</span>
+          </h3>
+        </div>
+        <p>
+          <span class="lang-en">Designed by Joseph Bové and opened in 1825, the Bolshoi Theatre is one of the world's most famous opera and ballet venues. In December 1922, the Bolshoi played a crucial political role when the First All-Union Congress of Soviets met here to officially declare the creation of the USSR. The Soviet government actively subsidized the theatre to make high art accessible to workers and to use ballet as a tool of cultural diplomacy. It stands as an iconic symbol of Russian artistic legacy and state-sponsored prestige.</span>
+          <span class="lang-ru">Построенный по проекту Иосифа Бове и открытый в 1825 году, Большой театр является одной из самых известных оперных и балетных площадок мира. В декабре 1922 года театр сыграл важнейшую политическую роль — именно здесь проходил Первый Всесоюзный съезд Советов, официально провозгласивший создание СССР. Советское правительство активно субсидировало театр, чтобы сделать высокое искусство доступным для рабочих и использовать балет как инструмент культурной дипломатии. Он является символом великого художественного наследия России и государственного престижа.</span>
+        </p>
+      </div>
+      
+      <!-- Block 2: Interactive Task -->
+      <div class="block b-task anim a-up d4">
+        <div class="b-head">
+          <i class="fas fa-clipboard-check"></i>
+          <h3>
+            <span class="lang-en">Interactive Task</span>
+            <span class="lang-ru">Интерактивное задание</span>
+          </h3>
+        </div>
+        <p>
+          <strong>
+            <span class="lang-en">📸 Photo Task:</span>
+            <span class="lang-ru">📸 Фото-задание:</span>
+          </strong><br>
+          <span class="lang-en">Stand in front of the main portico. Look at the bronze quadriga of Apollo on top of the pediment. Photograph the front facade of the building. Look at the architectural style and compare it to the main classical theaters in your home country.</span>
+          <span class="lang-ru">Встаньте перед главным портиком. Посмотрите на бронзовую квадригу Аполлона на фронтоне. Сделайте снимок фасада здания. Рассмотрите архитектурный стиль и сравните его с главными классическими театрами вашей родной страны.</span>
+        </p>
+      </div>
+      
+      <!-- Block 3: Reflection -->
+      <div class="block b-think anim a-up d5">
+        <div class="b-head">
+          <i class="fas fa-lightbulb"></i>
+          <h3>
+            <span class="lang-en">Reflection Question</span>
+            <span class="lang-ru">Вопрос для размышления</span>
+          </h3>
+        </div>
+        <p>
+          <em>
+            <span class="lang-en">"The USSR officially declared its birth inside the Bolshoi Theatre, a building originally built for imperial elites. Why did the early Bolsheviks choose a classical cultural palace to establish the world's first socialist state instead of a new industrial monument?"</span>
+            <span class="lang-ru">«СССР официально объявил о своем рождении в Большом театре, изначально построенном для императорской элиты. Почему ранние большевики выбрали классический дворец культуры для создания первого в мире социалистического государства, а не новый индустриальный монумент?»</span>
+          </em>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     SLIDE 6 — STOP 4: METRO KOMSOMOLSKAYA
+     ═══════════════════════════════════════════ -->
+<section class="slide" id="s6">
+  <div class="slide-bg">
+    <img src="pictures/komsomolskaya.jpg" alt="Komsomolskaya Metro Station" class="bg-img">
+    <div class="overlay dark-overlay"></div>
+  </div>
+  <div class="content loc-layout">
+    <div class="loc-head">
+      <div class="loc-number anim a-down">04</div>
+      <h2 class="loc-name anim a-up d1">
+        <span class="lang-en">Metro: Komsomolskaya Station</span>
+        <span class="lang-ru">Метро: станция «Комсомольская»</span>
+      </h2>
+      <div class="loc-badges anim a-up d2">
+        <span class="loc-badge"><i class="far fa-calendar"></i> 
+          <span class="lang-en">Opened January 30, 1952</span>
+          <span class="lang-ru">Открыта 30 января 1952 года</span>
+        </span>
+        <span class="loc-badge"><i class="fas fa-map-pin"></i> 
+          <span class="lang-en">Komsomolskaya Sq., Moscow</span>
+          <span class="lang-ru">Комсомольская площадь, Москва</span>
+        </span>
+        <span class="loc-badge"><i class="fas fa-ruler-combined"></i> 
+          <span class="lang-en">Style: Stalinist Baroque</span>
+          <span class="lang-ru">Стиль: Сталинское барокко</span>
+        </span>
+      </div>
+    </div>
+    
+    <div class="loc-grid">
+      <!-- Block 1: History -->
+      <div class="block b-history anim a-up d3">
+        <div class="b-head">
+          <i class="fas fa-scroll"></i>
+          <h3>
+            <span class="lang-en">Historical Context</span>
+            <span class="lang-ru">Исторический контекст</span>
+          </h3>
+        </div>
+        <p>
+          <span class="lang-en">Opened in 1952 as part of the Ring Line, Komsomolskaya is a masterpiece of Stalinist Empire style architecture designed by Alexey Shchusev. Stalin envisioned the Moscow Metro as "palaces for the people," bringing royal-quality architecture to the working class. The station's Baroque-style yellow ceiling features eight massive mosaic panels depicting famous Russian military heroes. Located under three major railway stations, it was built to impress travelers arriving in the Soviet capital. It represents the fusion of historic patriotism with communist propaganda.</span>
+          <span class="lang-ru">Открытая в 1952 году в составе Кольцевой линии, «Комсомольская» — шедевр сталинского ампира, созданный по проекту Алексея Щусева. Сталин задумывал московское метро как «дворцы для народа», приносящие архитектуру королевского уровня рабочему классу. Барочный желтый потолок станции украшен восемью массивными мозаичными панно с изображением великих военачальников России. Находясь под тремя вокзалами, она призвана была поражать гостей советской столицы. Станция представляет собой слияние исторического патриотизма и коммунистической пропаганды.</span>
+        </p>
+      </div>
+      
+      <!-- Block 2: Interactive Task -->
+      <div class="block b-task anim a-up d4">
+        <div class="b-head">
+          <i class="fas fa-clipboard-check"></i>
+          <h3>
+            <span class="lang-en">Interactive Task</span>
+            <span class="lang-ru">Интерактивное задание</span>
+          </h3>
+        </div>
+        <p>
+          <strong>
+            <span class="lang-en">📸 Photo Task:</span>
+            <span class="lang-ru">📸 Фото-задание:</span>
+          </strong><br>
+          <span class="lang-en">Take a metro ride to Komsomolskaya. Photograph the ornate chandeliers and the yellow ceiling mosaics. Find the mosaic panel depicting Vladimir Lenin addressing a crowd. Write down 3 details of the mosaic.</span>
+          <span class="lang-ru">Прокатитесь на метро до станции «Комсомольская». Сфотографируйте изящные люстры и мозаики на желтом своде. Найдите мозаичное панно с изображением Ленина, выступающего перед толпой. Запишите 3 детали, которые вы заметили на этой мозаике.</span>
+        </p>
+      </div>
+      
+      <!-- Block 3: Reflection -->
+      <div class="block b-think anim a-up d5">
+        <div class="b-head">
+          <i class="fas fa-lightbulb"></i>
+          <h3>
+            <span class="lang-en">Reflection Question</span>
+            <span class="lang-ru">Вопрос для размышления</span>
+          </h3>
+        </div>
+        <p>
+          <em>
+            <span class="lang-en">"Stalinist metro stations used classical vaults, gold mosaics, and chandeliers, which were historically associated with palaces of monarchs and churches. Why did the Soviet state use religious and imperial design codes to celebrate a socialist, atheist workers' state?"</span>
+            <span class="lang-ru">«Сталинские станции метро использовали классические своды, золотые мозаики и люстры, которые исторически ассоциировались с дворцами монархов и церквями. Почему советское государство использовало религиозные и имперские дизайнерские коды для прославления социалистического рабочего государства?»</span>
+          </em>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     SLIDE 7 — STOP 5: VDNKh
+     ═══════════════════════════════════════════ -->
+<section class="slide" id="s7">
+  <div class="slide-bg">
+    <img src="pictures/vdnkh.jpg" alt="VDNKh Exhibition Center" class="bg-img">
+    <div class="overlay dark-overlay"></div>
+  </div>
+  <div class="content loc-layout">
+    <div class="loc-head">
+      <div class="loc-number anim a-down">05</div>
+      <h2 class="loc-name anim a-up d1">
+        <span class="lang-en">VDNKh Exhibition Center</span>
+        <span class="lang-ru">ВДНХ Выставочный Центр</span>
+      </h2>
+      <div class="loc-badges anim a-up d2">
+        <span class="loc-badge"><i class="far fa-calendar"></i> 
+          <span class="lang-en">Established 1939 (ВСХВ)</span>
+          <span class="lang-ru">Создана в 1939 году (ВСХВ)</span>
+        </span>
+        <span class="loc-badge"><i class="fas fa-map-pin"></i> 
+          <span class="lang-en">Prospekt Mira 119, Moscow</span>
+          <span class="lang-ru">Проспект Мира, 119, Москва</span>
+        </span>
+        <span class="loc-badge"><i class="fas fa-ruler-combined"></i> 
+          <span class="lang-en">Area: 325 Hectares</span>
+          <span class="lang-ru">Площадь: 325 гектаров</span>
+        </span>
+      </div>
+    </div>
+    
+    <div class="loc-grid">
+      <!-- Block 1: History -->
+      <div class="block b-history anim a-up d3">
+        <div class="b-head">
+          <i class="fas fa-scroll"></i>
+          <h3>
+            <span class="lang-en">Historical Context</span>
+            <span class="lang-ru">Исторический контекст</span>
+          </h3>
+        </div>
+        <p>
+          <span class="lang-en">Established in 1939 as the All-Union Agricultural Exhibition and later renamed VDNKh, this massive park was built to showcase the successes of Soviet agriculture, science, and industry. The center features dozens of grand pavilions representing different Soviet republics and industrial sectors, organized around the famous Friendship of Nations Fountain. VDNKh served as a primary propaganda tool, depicting a prosperous, unified Soviet society that hid the realities of collectivization. Today, it is a popular cultural park that blends Soviet nostalgia with modern entertainment.</span>
+          <span class="lang-ru">Созданная в 1939 году как Всесоюзная сельскохозяйственная выставка (ВСХВ), а позже переименованная в ВДНХ, эта огромная территория была построена для демонстрации успехов советского сельского хозяйства, науки и промышленности. Комплекс включает в себя десятки великолепных павильонов, представляющих советские республики и отрасли промышленности, сгруппированных вокруг знаменитого фонтана «Дружба народов». ВДНХ служил главным инструментом пропаганды, рисуя процветающее советское общество. Сегодня это популярный парк культуры.</span>
+        </p>
+      </div>
+      
+      <!-- Block 2: Interactive Task -->
+      <div class="block b-task anim a-up d4">
+        <div class="b-head">
+          <i class="fas fa-clipboard-check"></i>
+          <h3>
+            <span class="lang-en">Interactive Task</span>
+            <span class="lang-ru">Интерактивное задание</span>
+          </h3>
+        </div>
+        <p>
+          <strong>
+            <span class="lang-en">📸 Fountain Observation:</span>
+            <span class="lang-ru">📸 Наблюдение у фонтана:</span>
+          </strong><br>
+          <span class="lang-en">Walk to the Friendship of Nations Fountain. Look at the gilded statues representing the 16 Soviet republics (including the Karelo-Finnish SSR). Photograph the pavilion of your favorite republic or industry. Read the plaques to see when it was built.</span>
+          <span class="lang-ru">Подойдите к фонтану «Дружба народов». Рассмотрите позолоченные статуи, представляющие 16 советских республик (включая Карело-Финскую ССР). Сделайте снимок павильона вашей любимой республики или отрасли. Найдите на павильонах советские гербы и даты их постройки.</span>
+        </p>
+      </div>
+      
+      <!-- Block 3: Reflection -->
+      <div class="block b-think anim a-up d5">
+        <div class="b-head">
+          <i class="fas fa-lightbulb"></i>
+          <h3>
+            <span class="lang-en">Reflection Question</span>
+            <span class="lang-ru">Вопрос для размышления</span>
+          </h3>
+        </div>
+        <p>
+          <em>
+            <span class="lang-en">"VDNKh presented a utopian vision of Soviet life, displaying abundance and cooperation while millions faced food shortages and political repression in reality. What is the role of architecture in political propaganda? How does a society deal with monumentality that was built to celebrate a myth?"</span>
+            <span class="lang-ru">«ВДНХ представлял утопическое видение советской жизни, показывая изобилие и сотрудничество в то время, когда в реальности миллионы людей сталкивались с дефицитом товаров. Какова роль архитектуры в политической пропаганде? Как общество относится к памятникам монументализма, созданным для прославления мифа?»</span>
+          </em>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     SLIDE 8 — STOP 6: WORKER AND KOLKHOZ WOMAN
+     ═══════════════════════════════════════════ -->
+<section class="slide" id="s8">
+  <div class="slide-bg">
+    <img src="pictures/worker.jpg" alt="Worker and Kolkhoz Woman Monument" class="bg-img">
+    <div class="overlay dark-overlay"></div>
+  </div>
+  <div class="content loc-layout">
+    <div class="loc-head">
+      <div class="loc-number anim a-down">06</div>
+      <h2 class="loc-name anim a-up d1">
+        <span class="lang-en">Worker & Kolkhoz Woman</span>
+        <span class="lang-ru">Рабочий и колхозница</span>
+      </h2>
+      <div class="loc-badges anim a-up d2">
+        <span class="loc-badge"><i class="far fa-calendar"></i> 
+          <span class="lang-en">Created 1937</span>
+          <span class="lang-ru">Создана в 1937 г.</span>
+        </span>
+        <span class="loc-badge"><i class="fas fa-map-pin"></i> 
+          <span class="lang-en">Prospekt Mira, 123b, Moscow</span>
+          <span class="lang-ru">Проспект Мира, 123б, Москва</span>
+        </span>
+        <span class="loc-badge"><i class="fas fa-ruler-combined"></i> 
+          <span class="lang-en">Height: 24m (pedestal 34.5m)</span>
+          <span class="lang-ru">Высота: 24м (постамент 34.5м)</span>
+        </span>
+      </div>
+    </div>
+    
+    <div class="loc-grid">
+      <!-- Block 1: History -->
+      <div class="block b-history anim a-up d3">
+        <div class="b-head">
+          <i class="fas fa-scroll"></i>
+          <h3>
+            <span class="lang-en">Historical Context</span>
+            <span class="lang-ru">Исторический контекст</span>
+          </h3>
+        </div>
+        <p>
+          <span class="lang-en">Designed by Vera Mukhina for the Soviet pavilion at the 1937 World's Fair in Paris, this monumental 24-meter stainless steel sculpture depicts a male worker and a female collective farmer holding a hammer and sickle high. The sculpture is a masterpiece of socialist realism, designed to symbolize the union of the working class and the peasantry. Placed directly opposite the Nazi eagle pavilion in Paris, it served as a powerful declaration of Soviet industrial progress and ideological victory. Today, it stands on a high pedestal near VDNKh as a key landmark of Moscow.</span>
+          <span class="lang-ru">Созданная Верой Мухиной для советского павильона на Всемирной выставке 1937 года в Париже, эта монументальная 24-метровая скульптура из нержавеющей стали изображает рабочего и колхозницу, высоко поднявших серп и молот. Скульптура является шедевром соцреализма, призванным символизировать союз рабочего класса и крестьянства. В Париже она стояла прямо напротив павильона нацистской Германии, служа мощным манифестом советского прогресса. Сегодня она возвышается на постаменте возле ВДНХ.</span>
+        </p>
+      </div>
+      
+      <!-- Block 2: Interactive Task -->
+      <div class="block b-task anim a-up d4">
+        <div class="b-head">
+          <i class="fas fa-clipboard-check"></i>
+          <h3>
+            <span class="lang-en">Interactive Task</span>
+            <span class="lang-ru">Интерактивное задание</span>
+          </h3>
+        </div>
+        <p>
+          <strong>
+            <span class="lang-en">📸 Photo & Material Task:</span>
+            <span class="lang-ru">📸 Фото и анализ материала:</span>
+          </strong><br>
+          <span class="lang-en">Stand under the pedestal of the sculpture and look up. Photograph the sculpture from an angle that highlights its sense of forward motion. How does the choice of stainless steel affect the sculpture's appearance and message?</span>
+          <span class="lang-ru">Встаньте под постамент скульптуры и посмотрите вверх. Сделайте снимок под углом, подчеркивающим динамику движения вперед. Запишите, как выбор материала (нержавеющая сталь) влияет на внешний вид скульптуры и ее посыл.</span>
+        </p>
+      </div>
+      
+      <!-- Block 3: Reflection -->
+      <div class="block b-think anim a-up d5">
+        <div class="b-head">
+          <i class="fas fa-lightbulb"></i>
+          <h3>
+            <span class="lang-en">Reflection Question</span>
+            <span class="lang-ru">Вопрос для размышления</span>
+          </h3>
+        </div>
+        <p>
+          <em>
+            <span class="lang-en">"The hammer and sickle represented the union of the industrial worker and the agricultural peasant. How did the Soviet state represent gender equality in its public art? Does this sculpture represent real social equality or an idealized state ideology?"</span>
+            <span class="lang-ru">«Серп и молот олицетворяли союз промышленного рабочего и крестьянки. Как советское государство изображало гендерное равенство в своем искусстве? Отражает ли эта скульптура реальное социальное равенство или это идеализированная государственная идеология?»</span>
+          </em>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     SLIDE 9 — ROUTE MAP & STATS
+     ═══════════════════════════════════════════ -->
+<section class="slide" id="s9">
+  <div class="slide-bg">
+    <img src="pictures/map.jpg" alt="Soviet Moscow Quest Route Map" class="bg-img">
+    <div class="overlay dark-overlay"></div>
+  </div>
+  <div class="content center-col">
+    <span class="chip anim a-down"><i class="fas fa-map"></i> 
+      <span class="lang-en">Route Summary</span>
+      <span class="lang-ru">Карта маршрута</span>
+    </span>
+    <h2 class="sec-title anim a-up d1">
+      <span class="lang-en">Soviet Moscow Quest Route</span>
+      <span class="lang-ru">Маршрут по советской Москве</span>
+    </h2>
+    
+    <!-- Route visual representation -->
+    <div class="map-card anim a-up d2">
+      <div class="route-visual">
+        <div class="rv-stop">
+          <div class="rv-dot red"></div>
+          <span class="lang-en">Red Square</span><span class="lang-ru">Красная пл.</span>
+          <small><span class="lang-en">Start (Mausoleum)</span><span class="lang-ru">Старт (Мавзолей)</span></small>
+        </div>
+        <div class="rv-line"></div>
+        <div class="rv-stop">
+          <div class="rv-dot blue"></div>
+          <span class="lang-en">GUM</span><span class="lang-ru">ГУМ</span>
+          <small><span class="lang-en">Retail palace</span><span class="lang-ru">Дворец торговли</span></small>
+        </div>
+        <div class="rv-line"></div>
+        <div class="rv-stop">
+          <div class="rv-dot purple"></div>
+          <span class="lang-en">Bolshoi</span><span class="lang-ru">Большой</span>
+          <small><span class="lang-en">USSR birth place</span><span class="lang-ru">Родина СССР</span></small>
+        </div>
+        <div class="rv-line dashed"></div>
+        <div class="rv-stop">
+          <div class="rv-dot orange"></div>
+          <span class="lang-en">Komsomolskaya</span><span class="lang-ru">Комсомольская</span>
+          <small>🚇 <span class="lang-en">Metro ride</span><span class="lang-ru">Поездка в метро</span></small>
+        </div>
+        <div class="rv-line"></div>
+        <div class="rv-stop">
+          <div class="rv-dot green"></div>
+          <span class="lang-en">VDNKh</span><span class="lang-ru">ВДНХ</span>
+          <small><span class="lang-en">Agriculture center</span><span class="lang-ru">Павильоны ВСХВ</span></small>
+        </div>
+        <div class="rv-line"></div>
+        <div class="rv-stop">
+          <div class="rv-dot gold"></div>
+          <span class="lang-en">Worker</span><span class="lang-ru">Рабочий</span>
+          <small><span class="lang-en">End (Sculpture)</span><span class="lang-ru">Финиш (Монумент)</span></small>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Stats grid -->
+    <div class="stats anim a-up d3">
+      <div class="stat">
+        <div class="stat-icon"><i class="fas fa-shoe-prints"></i></div>
+        <div class="stat-val">~6.5 km</div>
+        <div class="stat-lbl"><span class="lang-en">Total Distance</span><span class="lang-ru">Общая дистанция</span></div>
+      </div>
+      <div class="stat">
+        <div class="stat-icon"><i class="fas fa-hourglass-half"></i></div>
+        <div class="stat-val">2.5–3 h</div>
+        <div class="stat-lbl"><span class="lang-en">Walking Duration</span><span class="lang-ru">Время прогулки</span></div>
+      </div>
+      <div class="stat">
+        <div class="stat-icon"><i class="fas fa-map-marker-alt"></i></div>
+        <div class="stat-val">6</div>
+        <div class="stat-lbl"><span class="lang-en">Historical Stops</span><span class="lang-ru">Исторических точек</span></div>
+      </div>
+      <div class="stat">
+        <div class="stat-icon"><i class="fas fa-subway"></i></div>
+        <div class="stat-val">1</div>
+        <div class="stat-lbl"><span class="lang-en">Metro Ride</span><span class="lang-ru">Поездка в метро</span></div>
+      </div>
+      <div class="stat">
+        <div class="stat-icon"><i class="fas fa-camera"></i></div>
+        <div class="stat-val">10+</div>
+        <div class="stat-lbl"><span class="lang-en">Interactive Tasks</span><span class="lang-ru">Интерактивных задач</span></div>
+      </div>
+    </div>
+    
+    <p class="map-hint anim a-up d4">
+      <i class="fas fa-info-circle"></i>
+      <span class="lang-en">Route tip: Best started at Okhotny Ryad metro station. Purchase a Troyka card for the metro ride.</span>
+      <span class="lang-ru">Совет по маршруту: Лучше начать со ст. метро «Охотный Ряд». Приобретите карту «Тройка» для проезда в метро.</span>
+    </p>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     SLIDE 10 — REFLECTION & THANK YOU
+     ═══════════════════════════════════════════ -->
+<section class="slide" id="s10">
+  <div class="slide-bg">
+    <img src="pictures/thanks.jpg" alt="Moscow cityscape at sunset" class="bg-img">
+    <div class="overlay red-gradient"></div>
+  </div>
+  <div class="content center-col" style="gap:8px;">
+    <span class="chip anim a-down"><i class="fas fa-pen-fancy"></i> 
+      <span class="lang-en">Written Reflection</span>
+      <span class="lang-ru">Письменная рефлексия</span>
+    </span>
+    <h2 class="sec-title anim a-up d1" style="font-size:1.8rem;">
+      <span class="lang-en">Our Reflection & Conclusion</span>
+      <span class="lang-ru">Наша рефлексия и заключение</span>
+    </h2>
+    
+    <!-- Written Reflection — PDF requires 5-10 sentences -->
+    <div class="map-card anim a-up d2" style="text-align:left; padding:20px 24px;">
+      <p class="text" style="margin:0; line-height:1.9; font-size:0.85rem;">
+        <span class="lang-en"><strong>1.</strong> During this quest, we learned that Soviet Moscow was designed not just as a capital city, but as a physical monument to communist ideology. <strong>2.</strong> We were surprised to discover that the USSR was officially declared inside the Bolshoi Theatre in December 1922 — a building originally built for imperial elites. <strong>3.</strong> The Komsomolskaya Metro station amazed us with its palace-like grandeur; Stalin genuinely believed that underground stations should be "palaces for the working class." <strong>4.</strong> Walking from Red Square to VDNKh, we noticed how each landmark tells a different chapter of Soviet history — from revolution (1917) to propaganda (1937) to Cold War prestige. <strong>5.</strong> GUM's transformation from a Tsarist shopping arcade into a Soviet state store and then back into a luxury mall perfectly mirrors Russia's economic shifts. <strong>6.</strong> Vera Mukhina's "Worker and Kolkhoz Woman" sculpture, created for the 1937 Paris World's Fair, was placed directly opposite the Nazi German pavilion — a visual ideological battle. <strong>7.</strong> Compared to our home country, where historical monuments usually celebrate individual rulers, Soviet monuments celebrate collective labour and the working class as a whole. <strong>8.</strong> We also noticed that many Soviet symbols (the hammer and sickle, the red star) are still present on buildings, even though the USSR collapsed in 1991. <strong>9.</strong> This project helped us understand that architecture is never neutral — it always carries a political message. <strong>10.</strong> Overall, this walking quest gave us a deeper, first-hand understanding of how the Soviet state shaped Moscow's identity through stone, steel, and ideology.</span>
+        <span class="lang-ru"><strong>1.</strong> Во время этого квеста мы узнали, что советская Москва была спроектирована не просто как столица, а как физический монумент коммунистической идеологии. <strong>2.</strong> Нас удивило, что СССР был официально провозглашён в Большом театре в декабре 1922 года — здании, изначально построенном для императорской элиты. <strong>3.</strong> Станция метро «Комсомольская» поразила нас дворцовым великолепием; Сталин искренне считал, что подземные станции должны быть «дворцами для рабочего класса». <strong>4.</strong> Пройдя от Красной площади до ВДНХ, мы заметили, как каждый памятник рассказывает свою главу советской истории — от революции (1917) до пропаганды (1937). <strong>5.</strong> Превращение ГУМа из царского торгового пассажа в советский государственный магазин, а затем обратно в люксовый молл идеально отражает экономические трансформации России. <strong>6.</strong> Скульптура Веры Мухиной «Рабочий и колхозница», созданная для Всемирной выставки 1937 года в Париже, стояла напротив павильона нацистской Германии — визуальная идеологическая битва. <strong>7.</strong> По сравнению с нашей родной страной, где памятники прославляют отдельных правителей, советские монументы воспевают коллективный труд и рабочий класс. <strong>8.</strong> Мы также заметили, что многие советские символы (серп и молот, красная звезда) до сих пор присутствуют на зданиях, несмотря на распад СССР в 1991 году. <strong>9.</strong> Этот проект помог нам понять, что архитектура никогда не бывает нейтральной — она всегда несёт политическое послание. <strong>10.</strong> В целом, этот пешеходный квест дал нам глубокое, непосредственное понимание того, как советское государство формировало облик Москвы через камень, сталь и идеологию.</span>
+      </p>
+    </div>
+    
+    <div class="thanks anim a-up d3">
+      <h2 class="thanks-title">
+        <span class="lang-en">Thank You!</span>
+        <span class="lang-ru">Спасибо за внимание!</span>
+      </h2>
+      <p class="thanks-sub">
+        <span class="lang-en">We welcome your questions about the historical content 🙋</span>
+        <span class="lang-ru">Будем рады ответить на ваши вопросы по историческому содержанию 🙋</span>
+      </p>
+    </div>
+  </div>
+  <div class="particles"></div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     SLIDE NAVIGATION CONTROL BAR
+     ═══════════════════════════════════════════ -->
+<div class="slide-nav">
+  <button class="nav-btn" id="prevBtn" onclick="prevSlide()"><i class="fas fa-chevron-left"></i></button>
+  <div class="nav-dots" id="navDots"></div>
+  <button class="nav-btn" id="nextBtn" onclick="nextSlide()"><i class="fas fa-chevron-right"></i></button>
+  <span class="slide-counter"><span id="currentSlide">1</span> / <span id="totalSlides">10</span></span>
+  <!-- Dynamic Language Switcher -->
+  <button class="nav-btn" id="langToggle" onclick="toggleLang()" style="width:auto; padding:0 12px; border-radius:20px; font-weight:700; font-size:11px; display:flex; align-items:center; gap:6px; border-color:var(--gold);">
+    <i class="fas fa-globe" style="color:var(--gold);"></i><span id="langLabel" style="color:var(--gold);">RU</span>
+  </button>
+</div>
+
+<!-- Scripts -->
+<script src="script.js"></script>
+<script>
+  // Language Switcher Logic
+  function toggleLang() {
+    if (document.body.classList.contains('lang-en')) {
+      document.body.classList.remove('lang-en');
+      document.body.classList.add('lang-ru');
+      document.getElementById('langLabel').textContent = 'EN';
+    } else {
+      document.body.classList.remove('lang-ru');
+      document.body.classList.add('lang-en');
+      document.getElementById('langLabel').textContent = 'RU';
+    }
+  }
+  // Initialize with English as default
+  document.body.classList.add('lang-en');
+</script>
+</body>
+</html>
